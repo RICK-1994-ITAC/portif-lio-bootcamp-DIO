@@ -1,0 +1,500 @@
+/*Responsividade*/
+
+@media(max-width: 1024px){
+
+    section{
+        padding: 0 2rem;
+    }
+
+    header .menu a {
+        font-size: 1.1rem;
+    }
+
+    .home .home-apresentacao h2 span,
+    .home .home-apresentacao h1 {
+        font-size: 2rem;
+    }
+
+    .home .home-apresentacao{
+        padding-top: 4rem;
+    }
+
+    .home .home-apresentacao 
+    .home-apresentacao-descricao h5{
+        font-size: 1rem;
+    }
+
+    .home .home-apresentacao .home-medias-icons
+    a i{
+        padding: .5rem;
+        font-size: 2.5rem;
+    }
+
+    .home .home-image {
+       padding-top: 4rem;
+    }
+
+    .home .home-image img {
+        width: 60%;
+        height: 70%;
+    }
+
+    .sobre .sobre-image {
+        width: 50vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sobre .sobre-image img{
+        height: 50%;
+        width: 40;
+    }
+
+    .sobre-conteudo h1{
+        font-size: 2.5rem;
+    }
+
+    .sobre-conteudo p,
+    .sobre-conteudo span.msg{
+        font-size: 1rem;
+    }
+
+    .projetos {
+        padding: 8rem 2rem;
+    }
+
+    .projetos .projeto-container
+    .projeto-box{
+        width: 45%;
+    }
+
+    .contato form{
+        width: 60%;
+    }
+
+    .contato h1{
+        margin-bottom: .6rem;
+    }
+
+    .contato form input{
+        padding: 1rem;
+       
+    }
+
+    .contato form .btn{
+        padding: .5rem .8rem;
+    }
+
+    footer {
+        padding: 0 2rem;
+    }
+}
+
+@media(max-width: 768px){
+    section{
+        padding: 0 3rem;
+    }
+
+    .home .home-apresentacao{
+        width: 50%;
+    }
+
+    .home .home-image {
+        align-items: center;
+    }
+
+    .home .home-image img {
+        width: 80%;
+        height: 60%;
+    }
+
+    header #menu-icon {
+        visibility: visible;
+        position: relative;
+        z-index: 10;
+    }
+
+    header {
+        position: fixed;
+    }
+
+    header .logo-box{
+        z-index: 2;
+    }
+
+    header nav{
+        flex-direction: column;
+        position: absolute;
+        top: 0;
+        left: 0;
+        padding: 6rem 2rem;
+        width: 100%;
+        background-color:var(--bg-color);
+        box-shadow: rgba(0, 0, 0, .2);
+        border-bottom:1px solid var(--main-color);
+        visibility: hidden;   
+    }
+
+    header .menu {
+        padding: 8rem 3rem 2rem;
+    }
+
+    header .menu a {
+        font-size: 1rem;
+    }
+
+    .home .home-apresentacao .home-medias-icons {
+        margin-left: 2rem;
+    }
+
+    .home .home-apresentacao .home-medias-icons
+    a i{
+        padding: .5rem;
+        font-size: 2rem;
+    }
+
+    .sobre{
+        flex-direction: column-reverse;
+    }
+
+    .sobre .sobre-image {
+        width: 100vw;
+        height: 60vh;
+    }
+
+    .sobre .sobre-image img{
+        width: 35%;
+        height: 70%;
+        animation: float2 3s infinite ease-in-out;
+    }
+
+    @keyframes float2{
+        0%{
+            transform: translateY(0%);
+        }
+
+        50%{
+            transform: translateY(10%);
+        }
+
+        100% {
+            transform: translateY(0%);
+        }
+    }
+
+    .sobre .sobre-conteudo{
+        height: 40vh;
+        width: 100vw;
+        line-height: 1.3rem;
+    }
+
+    .sobre .sobre-conteudo h1{
+        font-size: 2rem;
+        padding-top: 4rem;
+    }
+
+    .sobre .sobre-conteudo p{
+        font-size: 1rem;
+        width: 100%;
+        padding: 0 2rem;
+        margin: 0;
+    }
+
+    .projetos .projeto-container{
+        width: 100vw;
+        gap: 1rem;
+    }
+
+    .projetos .projeto-container .projeto-box{
+        width: 45%;
+    }
+
+    .projetos .projeto-container
+     .projeto-box .info-projeto h4 {
+        font-size: 1.5rem;
+    }
+
+    .projetos .projeto-container
+    .projeto-box .info-projeto p {
+        font-size: 1rem;
+        padding: 0 1rem;
+    }
+
+    .projetos .projeto-container
+    .projeto-box .info-projeto a{
+        width: 3rem;
+        height: 3rem;
+        margin-top: .3rem;
+    }
+
+    .projetos .projeto-container
+    .projeto-box .info-projeto a i{
+        font-size: 1rem;
+    }
+
+    .contato form{
+        width: 60%;
+    }
+}
+
+/**/
+@media(max-width: 625px){
+
+    header{
+        height: 4.5rem;
+    }
+
+    header .logo-box i {
+        font-size: 4rem;
+    }
+
+    header .logo-box .logo {
+        font-size: 2rem;
+    }
+
+    .home {
+        flex-direction: column;
+        padding: 0 1.5rem;
+    }
+
+    .home .home-apresentacao{
+        width: 100%;
+        height: 40%;
+        padding: 7.5rem 0 0;
+    }
+
+    .home .home-apresentacao
+     .home-apresentacao-descricao{
+        margin: 0;
+     }
+
+    .home .home-apresentacao
+     .home-apresentacao-descricao h5{
+        margin-top: .4rem;
+        font-size: .8rem;
+    }
+
+    .home .home-apresentacao 
+    .home-medias-icons a i {
+        margin: 1rem 0;
+        font-size: 1.5rem;
+    }
+
+    .home .home-apresentacao h2 span,
+    .home .home-apresentacao h1{
+        font-size: 2rem;
+        line-height: 2rem;
+    }
+
+    .home .home-image{
+        padding: 0;
+        width: 100vw;
+        height: 50%;
+        text-align: center;
+    }
+
+    .home .home-image img {
+        width: 50%;
+        height: 80%;
+    }
+
+    .sobre h1 span {
+        font-size: 2.5rem;
+    }
+
+    .sobre .sobre-conteudo{
+        height: 50%;
+    }
+
+    .sobre .sobre-conteudo h1{
+        padding: 2rem 1rem 0;
+    }
+
+    .sobre .sobre-image {
+        width: 100vw;
+        height: 60%;
+    }
+
+    .sobre .sobre-image img{
+        width: 30%;
+        height: 50%;
+        animation: float2 3s infinite ease-in-out;
+    }
+
+    @keyframes float2{
+        0%{
+            transform: translateY(0%);
+        }
+
+        50%{
+            transform: translateY(30%);
+        }
+
+        100% {
+            transform: translateY(0%);
+        }
+    }
+
+    .projetos .projeto-container
+    .projeto-box {
+        width: 80%;
+    }
+
+    .projetos h1{
+        font-size: 2rem;
+    }
+
+    .projetos h1 span {
+        font-size: 2.5rem;
+    }
+
+    .contato h1{
+        font-size: 2rem;
+        margin: 4rem 0 0;
+    }
+
+    .contato h1 span{
+        font-size: 2.5rem;
+    }
+
+    .contato form .input-box{
+        flex-direction: column;
+        gap: .5rem;
+    }
+
+    .contato form{
+        gap: .5rem;
+        width: 70%;
+    }
+
+    .contato form .input-box input {
+        width: 100%;
+        padding: .5rem;
+    }
+
+    footer {
+        height: 4rem;
+        font-size: .8rem;
+    }
+}
+
+@media(max-width: 500px){
+    .home .home-apresentacao{
+        height: 50%;
+    }
+
+    .home .home-image {
+        height: 50%;
+    }
+
+    .home .home-image img {
+        height: 70%;
+        width: 50%;
+    }
+
+    .sobre {
+        height: 100vh;
+    }
+
+    .sobre .sobre-conteudo h1 {
+        padding: 2rem .8rem 0;
+    }
+
+    .sobre .sobre-conteudo {
+        height: 40%;
+    }
+
+    .sobre .sobre-image{
+        display: flex;
+        justify-content: center;
+        height: 60%;
+    }
+
+    .sobre .sobre-image img{
+        width: 35%;
+        height: 50%;
+        animation: float2 3s infinite ease-in-out;
+    }
+
+    @keyframes float2{
+        0%{
+            transform: translateY(15%);
+        }
+
+        50%{
+            transform: translateY(40%);
+        }
+
+        100% {
+            transform: translateY(15%);
+        }
+    }
+}
+
+@media(max-width: 426px){
+    .home .home-image img {
+        height: 80%;
+        width: 50%;
+    }
+}
+
+@media(max-width: 376px){
+
+    .home .home-image{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .home .home-image img {
+        height: 55%;
+        width: 50%;
+    }
+
+    .sobre .sobre-conteudo h1{
+        font-size: 1rem;
+        padding-top: 1rem;
+    }
+
+    .sobre .sobre-conteudo h1 span {
+        font-size: 1.5rem;
+    }
+
+    .sobre .sobre-conteudo h2{
+        font-size: 1.3rem;
+    }
+
+    .sobre .sobre-image{
+        align-items: flex-end;
+    }
+
+    .sobre .sobre-image img{
+        width: 40%;
+        height: 40%;
+        animation: float2 3s infinite ease-in-out;
+    }
+
+    @keyframes float2{
+        0%{
+            transform: translateY(-10%);
+        }
+
+        50%{
+            transform: translateY(-30%);
+        }
+
+        100% {
+            transform: translateY(-10%);
+        }
+    }
+
+    .contato form {
+        width: 100%;
+    }
+
+    .contato form .input-box input {
+        width: 100%;
+    }
+}
