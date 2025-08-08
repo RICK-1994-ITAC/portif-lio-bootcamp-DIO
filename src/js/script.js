@@ -46,9 +46,10 @@ menu.addEventListener('click',()=>{
 
 ScrollReveal({ 
     reset: true,
-    distance: '100px',
+    distance: '10%',
     duration: 2000,
-    delay: 200
+    delay: 200,
+    mobile: true
 });
 
 ScrollReveal().reveal('.home-apresentacao , .sobre-conteudo h1, .projetos h1 , .contato h1', { origin: 'top'})

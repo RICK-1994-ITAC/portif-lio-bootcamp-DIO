@@ -2,10 +2,6 @@
 
 @media(max-width: 1024px){
 
-    section{
-        padding: 0 2rem;
-    }
-
     header .menu a {
         font-size: 1.1rem;
     }
@@ -74,8 +70,8 @@
         width: 60%;
     }
 
-    .contato h1{
-        margin-bottom: .6rem;
+    .contato h1 {
+        margin: 5rem 0 .5rem;
     }
 
     .contato form input{
@@ -93,9 +89,6 @@
 }
 
 @media(max-width: 768px){
-    section{
-        padding: 0 3rem;
-    }
 
     .home .home-apresentacao{
         width: 50%;
@@ -103,11 +96,14 @@
 
     .home .home-image {
         align-items: center;
+        width: 50%;
+        height: 100vh;
+        padding: 2rem;
     }
 
     .home .home-image img {
-        width: 80%;
-        height: 60%;
+        width: 100%;
+        height: 50%;
     }
 
     header #menu-icon {
@@ -165,7 +161,7 @@
     }
 
     .sobre .sobre-image img{
-        width: 35%;
+        width: 30%;
         height: 70%;
         animation: float2 3s infinite ease-in-out;
     }
@@ -192,7 +188,6 @@
 
     .sobre .sobre-conteudo h1{
         font-size: 2rem;
-        padding-top: 4rem;
     }
 
     .sobre .sobre-conteudo p{
@@ -254,9 +249,11 @@
         font-size: 2rem;
     }
 
-    .home {
+    .home{
         flex-direction: column;
-        padding: 0 1.5rem;
+        padding: 3rem 1.5rem;
+        width: 100vw;
+        height: 100vh;
     }
 
     .home .home-apresentacao{
@@ -284,7 +281,7 @@
 
     .home .home-apresentacao h2 span,
     .home .home-apresentacao h1{
-        font-size: 2rem;
+        font-size: 1.5rem;
         line-height: 2rem;
     }
 
@@ -292,11 +289,11 @@
         padding: 0;
         width: 100vw;
         height: 50%;
-        text-align: center;
+        align-items: end;
     }
 
     .home .home-image img {
-        width: 50%;
+        width: 40%;
         height: 80%;
     }
 
@@ -319,7 +316,7 @@
 
     .sobre .sobre-image img{
         width: 30%;
-        height: 50%;
+        height: 65%;
         animation: float2 3s infinite ease-in-out;
     }
 
@@ -329,7 +326,7 @@
         }
 
         50%{
-            transform: translateY(30%);
+            transform: translateY(20%);
         }
 
         100% {
@@ -420,7 +417,7 @@
 
     @keyframes float2{
         0%{
-            transform: translateY(15%);
+            transform: translateY(30%)
         }
 
         50%{
@@ -428,15 +425,84 @@
         }
 
         100% {
-            transform: translateY(15%);
+            transform: translateY(30%);
         }
     }
 }
 
 @media(max-width: 426px){
+
+    .home .home-image {
+        align-items: center;
+    }
+
     .home .home-image img {
-        height: 80%;
+        height: 50%;
         width: 50%;
+        animation: float 3s infinite ease-in-out;
+    }
+
+    @keyframes float{
+        0%{
+            transform: translateY(-10%)
+        }
+
+        50%{
+            transform: translateY(0%);
+        }
+
+        100% {
+            transform: translateY(-10%);
+        }
+    }
+
+    .home .home-apresentacao {
+        padding: 6.5rem 0 0;
+    }
+
+    .home .home-apresentacao h2 span,
+    .home .home-apresentacao h1{
+        font-size: 1.5rem;
+        line-height: 2rem;
+    }
+
+    .sobre .sobre-conteudo h1{
+        font-size: 1.5rem;
+    }
+
+    .sobre .sobre-conteudo h1 span{
+        font-size: 2rem;
+    }
+
+    .sobre .sobre-conteudo h2{
+        font-size: 1.3rem;
+    }
+
+    .sobre .sobre-image{
+        display: flex;
+        align-items: center;
+        height: 60%;
+    }
+
+    .sobre .sobre-image img{
+        width: 40%;
+        height: 45%;
+    }
+
+    .projetos {
+        padding-top: 7rem;
+    }
+
+    .projetos h1 {
+        padding: 0;
+    }
+
+    .contato {
+        justify-content: flex-start;
+    }
+
+    .contato h1 {
+        padding: 2rem 0;
     }
 }
 
@@ -444,13 +510,13 @@
 
     .home .home-image{
         display: flex;
-        align-items: center;
+        align-items: end;
         justify-content: center;
     }
 
     .home .home-image img {
-        height: 55%;
-        width: 50%;
+        height: 65%;
+        width: 55%;
     }
 
     .sobre .sobre-conteudo h1{
@@ -472,7 +538,7 @@
 
     .sobre .sobre-image img{
         width: 40%;
-        height: 40%;
+        height: 45%;
         animation: float2 3s infinite ease-in-out;
     }
 
